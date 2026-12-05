@@ -695,6 +695,16 @@
         </literalExpression>
     </decision>
 
+    <decision name="time_013" id="_time_013">
+        <description>Tests FEEL expression: 'time("23:59:00z") + duration("PT2M") = time("00:01:00@Etc/UTC")' and expects result: 'true (boolean)'</description>
+        <question>Result of FEEL expression 'time("23:59:00z") + duration("PT2M") = time("00:01:00@Etc/UTC")'?</question>
+        <allowedAnswers>true (boolean)</allowedAnswers>
+        <variable name="time_013"/>
+        <literalExpression>
+            <text>time("23:59:00z") + duration("PT2M") = time("00:01:00@Etc/UTC")</text>
+        </literalExpression>
+    </decision>
+
     <decision name="datetime_001" id="_datetime_001">
         <description>Tests FEEL expression: 'date and time("2018-12-08T10:30:00") = date and time("2018-12-08T10:30:00")' and expects result: 'true (boolean)' </description>
         <question>Result of FEEL expression 'date and time("2018-12-08T10:30:00") = date and time("2018-12-08T10:30:00")'?</question>
