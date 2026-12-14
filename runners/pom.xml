@@ -94,14 +94,14 @@
       </modules>
     </profile>
     <profile>
-      <id>quantumdmn</id>
+      <id>quantumbpm</id>
       <activation>
         <file>
-          <exists>enable-quantumdmn.flag</exists>
+          <exists>enable-quantumbpm.flag</exists>
         </file>
       </activation>
       <modules>
-        <module>dmn-tck-runner-quantumdmn</module>
+        <module>dmn-tck-runner-quantumbpm</module>
       </modules>
     </profile>
   </profiles>
