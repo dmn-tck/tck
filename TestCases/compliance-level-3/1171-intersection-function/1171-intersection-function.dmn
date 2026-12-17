@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<semantic:definitions xmlns:semantic="https://www.omg.org/spec/DMN/" xmlns:triso="http://www.trisotech.com/2015/triso/modeling"  xmlns:dmndi="https://www.omg.org/spec/DMN/DMNDI/"  xmlns:di="https://www.omg.org/spec/SCE/DI/"  xmlns:dc="https://www.omg.org/spec/SCE/DC/"  xmlns:trisodmn="http://www.trisotech.com/2016/triso/dmn"  xmlns:feel="https://www.omg.org/spec/DMN/FEEL/"  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"  xmlns:xsd="http://www.w3.org/2001/XMLSchema"  xmlns="http://www.trisotech.com/definitions/_3a4054a5-c636-44e8-a5df-e66201e72414" id="_3a4054a5-c636-44e8-a5df-e66201e72414" name="1171-intersection-function" namespace="http://www.trisotech.com/definitions/_3a4054a5-c636-44e8-a5df-e66201e72414" exporter="Decision Modeler" exporterVersion="12.3.0" expressionLanguage="https://www.omg.org/spec/DMN/FEEL/" dmnVersion="1.7">
+    <semantic:extensionElements/>
+    <semantic:decision id="_f5d66e0e-422a-4ccd-ab98-d64c248e8389" name="number intersection" triso:readOnly="false">
+        <semantic:variable name="number intersection" id="_e25f287c-a1a7-48bf-9f03-ab3504fca92b"/>
+        <semantic:literalExpression id="_c88c75ac-5250-45c0-a780-7532a7e247ea" triso:descriptionVisible="false" triso:expressionId="_61f0873d-755c-4ae0-b464-098ab2ceabb6">
+            <semantic:text>intersection([1,2],[2,3], [2,3,4])</semantic:text>
+        </semantic:literalExpression>
+    </semantic:decision>
+    <semantic:decision id="_19e74b76-07c9-4a32-be3c-2b60db5582bb" name="string intersection" triso:readOnly="false">
+        <semantic:variable name="string intersection" id="_b7ad2359-abc0-470e-a719-19fab32e90a7"/>
+        <semantic:literalExpression id="_1aa4377b-5d4d-4414-81d7-4f9f29bb2754" triso:descriptionVisible="false" triso:expressionId="_385491cb-d225-4191-af9f-858a91492a20">
+            <semantic:text>intersection(["a","b","c"],["a","b"])</semantic:text>
+        </semantic:literalExpression>
+    </semantic:decision>
+    <semantic:decision id="_39164bad-c696-48fa-a653-216de6df2c9c" name="empty intersection" triso:readOnly="false">
+        <semantic:variable name="empty intersection" id="_8bde67c3-7f54-4183-a50e-fdcc2c9a0b25"/>
+        <semantic:literalExpression id="_a71704db-0db7-42bd-8cb3-9bf194df5835" triso:descriptionVisible="false" triso:expressionId="_ee18abc6-d7d6-465c-9708-d0e7938ced9b">
+            <semantic:text>intersection([1],[2])</semantic:text>
+        </semantic:literalExpression>
+    </semantic:decision>
+    <semantic:decision id="_66e77a57-1372-4cc8-a780-33c1e026c1a3" name="intersection with null" triso:readOnly="false">
+        <semantic:variable name="intersection with null" id="_048250d2-669c-44bb-b156-82edb1c025ac"/>
+        <semantic:literalExpression id="_f02852e0-450c-4c13-a958-af426d8f5f8e" triso:descriptionVisible="false" triso:expressionId="_414fbef3-aecc-4bc1-9f58-ce682022ef1d">
+            <semantic:text>intersection([1,2,3], null)</semantic:text>
+        </semantic:literalExpression>
+    </semantic:decision>
+    <dmndi:DMNDI>
+        <dmndi:DMNDiagram id="_b1f28238-6a87-497f-9a36-40f734f66f74" triso:modelElementRef="_be62c45a-d653-4cee-90b7-074cb260f222" name="Page 1">
+            <di:extension/>
+            <dmndi:Size height="1050" width="1485"/>
+            <dmndi:DMNShape id="_a89c0556-3acd-4d5a-a904-09dda9aa31e3" dmnElementRef="_f5d66e0e-422a-4ccd-ab98-d64c248e8389">
+                <dc:Bounds x="154.5" y="150" width="153" height="60"/>
+                <dmndi:DMNLabel sharedStyle="LS_3a4054a5-c636-44e8-a5df-e66201e72414_0" trisodmn:defaultBounds="true">
+                    <dmndi:DMNStyle labelHorizontalAlignement="center" labelVerticalAlignment="center"/>
+                </dmndi:DMNLabel>
+            </dmndi:DMNShape>
+            <dmndi:DMNShape id="_99cc53cd-b91e-4222-bcd7-ea18fd0ebb16" dmnElementRef="_19e74b76-07c9-4a32-be3c-2b60db5582bb">
+                <dc:Bounds x="397.5" y="150" width="153" height="60"/>
+                <dmndi:DMNLabel sharedStyle="LS_3a4054a5-c636-44e8-a5df-e66201e72414_0" trisodmn:defaultBounds="true">
+                    <dmndi:DMNStyle labelHorizontalAlignement="center" labelVerticalAlignment="center"/>
+                </dmndi:DMNLabel>
+            </dmndi:DMNShape>
+            <dmndi:DMNShape id="_4a8eb92b-be10-404d-8db6-988268849522" dmnElementRef="_39164bad-c696-48fa-a653-216de6df2c9c">
+                <dc:Bounds x="624.5" y="150" width="153" height="60"/>
+                <dmndi:DMNLabel sharedStyle="LS_3a4054a5-c636-44e8-a5df-e66201e72414_0" trisodmn:defaultBounds="true">
+                    <dmndi:DMNStyle labelHorizontalAlignement="center" labelVerticalAlignment="center"/>
+                </dmndi:DMNLabel>
+            </dmndi:DMNShape>
+            <dmndi:DMNShape id="_69e33455-13fc-4891-a0b2-e6e6048cb0bd" dmnElementRef="_66e77a57-1372-4cc8-a780-33c1e026c1a3">
+                <dc:Bounds x="841.5" y="150" width="153" height="60"/>
+                <dmndi:DMNLabel sharedStyle="LS_3a4054a5-c636-44e8-a5df-e66201e72414_0" trisodmn:defaultBounds="true">
+                    <dmndi:DMNStyle labelHorizontalAlignement="center" labelVerticalAlignment="center"/>
+                </dmndi:DMNLabel>
+            </dmndi:DMNShape>
+        </dmndi:DMNDiagram>
+        <dmndi:DMNStyle id="LS_3a4054a5-c636-44e8-a5df-e66201e72414_0" fontFamily="arial,helvetica,sans-serif" fontSize="11" fontBold="false" fontItalic="false" fontUnderline="false" fontStrikeThrough="false"/>
+    </dmndi:DMNDI>
+</semantic:definitions>
