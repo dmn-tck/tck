@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<semantic:definitions xmlns:semantic="https://www.omg.org/spec/DMN/" xmlns:triso="http://www.trisotech.com/2015/triso/modeling"  xmlns:dmndi="https://www.omg.org/spec/DMN/DMNDI/"  xmlns:di="https://www.omg.org/spec/SCE/DI/"  xmlns:dc="https://www.omg.org/spec/SCE/DC/"  xmlns:trisodmn="http://www.trisotech.com/2016/triso/dmn"  xmlns:feel="https://www.omg.org/spec/DMN/FEEL/"  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"  xmlns:xsd="http://www.w3.org/2001/XMLSchema"  xmlns="http://www.trisotech.com/definitions/_93366e3f-b7d8-41e4-bdff-a70d1f983ae4" id="_93366e3f-b7d8-41e4-bdff-a70d1f983ae4" name="Drawing 1" namespace="http://www.trisotech.com/definitions/_93366e3f-b7d8-41e4-bdff-a70d1f983ae4" exporter="Decision Modeler" exporterVersion="12.3.0" expressionLanguage="https://www.omg.org/spec/DMN/FEEL/" dmnVersion="1.8">
+    <semantic:decision name="random number between 0 and 1">
+        <semantic:variable name="random number between 0 and 1" typeRef="boolean"/>
+        <semantic:literalExpression typeRef="boolean">
+            <semantic:text>random number() in [0..1)</semantic:text>
+        </semantic:literalExpression>
+    </semantic:decision>
+    <semantic:decision name="different random number">
+        <semantic:variable name="different random number" typeRef="boolean"/>
+        <semantic:literalExpression typeRef="boolean">
+            <semantic:text>random number() != random number()</semantic:text>
+        </semantic:literalExpression>
+    </semantic:decision>
+    <semantic:decision name="random between in positive range">
+        <semantic:variable name="random between in positive range" typeRef="boolean"/>
+        <semantic:literalExpression typeRef="boolean">
+            <semantic:text>random between(1,5) in [1..5]</semantic:text>
+        </semantic:literalExpression>
+    </semantic:decision>
+    <semantic:decision name="random between in negative range">
+        <semantic:variable name="random between in negative range" typeRef="boolean"/>
+        <semantic:literalExpression typeRef="boolean">
+            <semantic:text>random between(-5,-1) in [-5..-1]</semantic:text>
+        </semantic:literalExpression>
+    </semantic:decision>
+    <semantic:decision name="random between with null range">
+        <semantic:variable name="random between with null range" typeRef="number"/>
+        <semantic:literalExpression typeRef="number">
+            <semantic:text>random between(null,null)</semantic:text>
+        </semantic:literalExpression>
+    </semantic:decision>
+    <semantic:decision name="random between with invalid range">
+        <semantic:variable name="random between with invalid range" typeRef="number"/>
+        <semantic:literalExpression typeRef="number">
+            <semantic:text>random between(7,4)</semantic:text>
+        </semantic:literalExpression>
+    </semantic:decision>
+
+</semantic:definitions>
