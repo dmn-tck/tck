@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<semantic:definitions xmlns:semantic="https://www.omg.org/spec/DMN/"  xmlns:triso="http://www.trisotech.com/2015/triso/modeling"  xmlns:dmndi="https://www.omg.org/spec/DMN/DMNDI/"  xmlns:di="https://www.omg.org/spec/SCE/DI/"  xmlns:dc="https://www.omg.org/spec/SCE/DC/"  xmlns:trisodmn="http://www.trisotech.com/2016/triso/dmn"  xmlns:feel="https://www.omg.org/spec/DMN/FEEL/"  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"  xmlns:xsd="http://www.w3.org/2001/XMLSchema"   xmlns="http://www.trisotech.com/definitions/_e28f93ad-d9a1-42e5-b378-377ce8bcc908" id="_e28f93ad-d9a1-42e5-b378-377ce8bcc908" name="1170-feel-trim-function" namespace="http://www.trisotech.com/definitions/_e28f93ad-d9a1-42e5-b378-377ce8bcc908" exporter="Decision Modeler" exporterVersion="12.3.0" expressionLanguage="https://www.omg.org/spec/DMN/FEEL/" xml:lang="en" dmnVersion="1.7">
+    <semantic:extensionElements/>
+    <semantic:decision id="_bb58ff95-f13d-499f-a61d-1ae7a48a1798" name="trim blank" triso:readOnly="false">
+        <semantic:variable name="trim blank" id="_d26d0191-ba2d-4dcf-bbe8-894516c137c2" typeRef="string"/>
+        <semantic:literalExpression id="_52c83150-8cf3-44bd-88e4-c7efcb4cd7c3" triso:descriptionVisible="false" typeRef="string" triso:expressionId="_a338bd83-fa6f-47fc-a75c-9035ffc47010">
+            <semantic:text>trim("")</semantic:text>
+        </semantic:literalExpression>
+    </semantic:decision>
+    <semantic:decision id="_5e404194-65f9-40f9-aa35-eb4a38962f6f" name="trim null" triso:readOnly="false">
+        <semantic:variable name="trim null" id="_fe9a380d-8ff7-44fb-b333-be36f857c161" typeRef="string"/>
+        <semantic:literalExpression id="_cc9379fd-35e5-4c3e-b4cd-4c853226cacf" triso:descriptionVisible="false" typeRef="string" triso:expressionId="_ce7d329c-0235-4e28-baff-58d3f1baf3c6">
+            <semantic:text>trim(null)</semantic:text>
+        </semantic:literalExpression>
+    </semantic:decision>
+    <semantic:decision id="_f1db4836-53d2-4281-94cb-1eda0686a2aa" name="trim single space at begining" triso:readOnly="false">
+        <semantic:variable name="trim single space at begining" id="_a3a5960a-825d-4d48-87d3-147d30262473" typeRef="string"/>
+        <semantic:literalExpression id="_466d3008-98d1-4a8c-95f0-dbccbb4be7e2" triso:descriptionVisible="false" typeRef="string" triso:expressionId="_eeb7e632-5907-48e2-8aa9-2742d1eb05f8">
+            <semantic:text>" space before"</semantic:text>
+        </semantic:literalExpression>
+    </semantic:decision>
+    <semantic:decision id="_f9523e85-fa92-457a-b0ae-932059a3147c" name="trim multiple space at end" triso:readOnly="false">
+        <semantic:variable name="trim multiple space at end" id="_62ee60f0-a13e-4933-9c26-1c6a72e48c8e" typeRef="string"/>
+        <semantic:literalExpression id="_88e137a5-1fd7-4494-85ad-00099b45ae52" triso:descriptionVisible="false" typeRef="string" triso:expressionId="_56ecea8b-bdd4-4696-8ab4-b21ffe4230f2">
+            <semantic:text>"space end       "</semantic:text>
+        </semantic:literalExpression>
+    </semantic:decision>
+    <semantic:decision id="_d27c0676-efa4-4bcf-b154-54f87d13417d" name="trim phrase" triso:readOnly="false">
+        <semantic:variable name="trim phrase" id="_42cbd92c-89bb-468b-9e81-3cfb926d34b6" typeRef="string"/>
+        <semantic:literalExpression id="_3644a644-76f3-452d-a376-191a8dc40a25" triso:descriptionVisible="false" typeRef="string" triso:expressionId="_b5fa7ee2-5a20-45f5-8593-fc9946fb5eed">
+            <semantic:text>"this is a phrase that does not require trimming"</semantic:text>
+        </semantic:literalExpression>
+    </semantic:decision>
+    <semantic:decision id="_7b0a5f3d-56ea-4ea2-9c48-a5fc9d032904" name="trim rule 61 spaces" triso:readOnly="false">
+        <semantic:variable name="trim rule 61 spaces" id="_8c82db4a-d4e3-4130-bb5b-e936f1d16c01" typeRef="string"/>
+        <semantic:literalExpression id="_30e4a4c6-4886-4a5f-9897-67d60b5dcd8c" triso:descriptionVisible="false" typeRef="string" triso:expressionId="_7b2fcc00-9b3b-43bd-a8ca-535c70d0bcb2">
+            <semantic:text>trim("\t \r\n\u0009\u0020\u0085\u00A0\u1680\u180E\u2000\u2001\u2002\u2003\u2004\u2005\u2006\u2007\u2008\u2009\u200A\u200B\u2028\u2029\u202F\u205F\u3000\uFEFF\u000A\u000B\u000C\u000D")</semantic:text>
+        </semantic:literalExpression>
+    </semantic:decision>
+    <dmndi:DMNDI>
+        <dmndi:DMNDiagram id="_060850c8-f673-43c1-a2e5-4f541c2b1ec6" triso:modelElementRef="_cd7cb55b-9170-4081-9699-61060283d88c" name="Page 1">
+            <di:extension/>
+            <dmndi:Size height="1050" width="1485"/>
+            <dmndi:DMNShape id="_981d8480-f9ad-44b6-a23d-4bacf2f54aba" dmnElementRef="_bb58ff95-f13d-499f-a61d-1ae7a48a1798">
+                <dc:Bounds x="211" y="172" width="153" height="60"/>
+                <dmndi:DMNLabel sharedStyle="LS_e28f93ad-d9a1-42e5-b378-377ce8bcc908_0" trisodmn:defaultBounds="true">
+                    <dmndi:DMNStyle labelHorizontalAlignement="center" labelVerticalAlignment="center"/>
+                </dmndi:DMNLabel>
+            </dmndi:DMNShape>
+            <dmndi:DMNShape id="_def8f17e-3384-46d0-ab51-3d7a55411238" dmnElementRef="_5e404194-65f9-40f9-aa35-eb4a38962f6f">
+                <dc:Bounds x="423" y="172" width="153" height="60"/>
+                <dmndi:DMNLabel sharedStyle="LS_e28f93ad-d9a1-42e5-b378-377ce8bcc908_0" trisodmn:defaultBounds="true">
+                    <dmndi:DMNStyle labelHorizontalAlignement="center" labelVerticalAlignment="center"/>
+                </dmndi:DMNLabel>
+            </dmndi:DMNShape>
+            <dmndi:DMNShape id="_f77e0825-6426-4fcb-bbfc-17ef4ad8cb4e" dmnElementRef="_f1db4836-53d2-4281-94cb-1eda0686a2aa">
+                <dc:Bounds x="656" y="172" width="153" height="60"/>
+                <dmndi:DMNLabel sharedStyle="LS_e28f93ad-d9a1-42e5-b378-377ce8bcc908_0" trisodmn:defaultBounds="true">
+                    <dmndi:DMNStyle labelHorizontalAlignement="center" labelVerticalAlignment="center"/>
+                </dmndi:DMNLabel>
+            </dmndi:DMNShape>
+            <dmndi:DMNShape id="_62155496-bdad-45d9-8fa6-7278884ada8b" dmnElementRef="_f9523e85-fa92-457a-b0ae-932059a3147c">
+                <dc:Bounds x="882.5" y="172" width="153" height="60"/>
+                <dmndi:DMNLabel sharedStyle="LS_e28f93ad-d9a1-42e5-b378-377ce8bcc908_0" trisodmn:defaultBounds="true">
+                    <dmndi:DMNStyle labelHorizontalAlignement="center" labelVerticalAlignment="center"/>
+                </dmndi:DMNLabel>
+            </dmndi:DMNShape>
+            <dmndi:DMNShape id="_6afdea01-b5eb-48ab-ab95-46a137c17392" dmnElementRef="_d27c0676-efa4-4bcf-b154-54f87d13417d">
+                <dc:Bounds x="1119.5" y="172" width="153" height="60"/>
+                <dmndi:DMNLabel sharedStyle="LS_e28f93ad-d9a1-42e5-b378-377ce8bcc908_0" trisodmn:defaultBounds="true">
+                    <dmndi:DMNStyle labelHorizontalAlignement="center" labelVerticalAlignment="center"/>
+                </dmndi:DMNLabel>
+            </dmndi:DMNShape>
+            <dmndi:DMNShape id="_0110f608-96df-4ed6-b30d-dc6771bed6d5" dmnElementRef="_7b0a5f3d-56ea-4ea2-9c48-a5fc9d032904">
+                <dc:Bounds x="221.5" y="382" width="153" height="60"/>
+                <dmndi:DMNLabel sharedStyle="LS_e28f93ad-d9a1-42e5-b378-377ce8bcc908_0" trisodmn:defaultBounds="true">
+                    <dmndi:DMNStyle labelHorizontalAlignement="center" labelVerticalAlignment="center"/>
+                </dmndi:DMNLabel>
+            </dmndi:DMNShape>
+        </dmndi:DMNDiagram>
+        <dmndi:DMNStyle id="LS_e28f93ad-d9a1-42e5-b378-377ce8bcc908_0" fontFamily="arial,helvetica,sans-serif" fontSize="11" fontBold="false" fontItalic="false" fontUnderline="false" fontStrikeThrough="false"/>
+    </dmndi:DMNDI>
+</semantic:definitions>

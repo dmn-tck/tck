@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<testCases xmlns="http://www.omg.org/spec/DMN/20160719/testcase" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <modelName>1170-feel-trim-function.dmn</modelName>
+    <testCase id="_163bc292-f45c-484a-8b98-645eeb3470b2" name="tc-1">
+        <resultNode name="trim blank">
+            <expected>
+                <value xsi:type="xsd:string"/>
+            </expected>
+        </resultNode>
+        <resultNode name="trim null">
+            <expected>
+                <value xsi:nil="true"/>
+            </expected>
+        </resultNode>
+        <resultNode name="trim single space at begining">
+            <expected>
+                <value xsi:type="xsd:string"> space before</value>
+            </expected>
+        </resultNode>
+        <resultNode name="trim multiple space at end">
+            <expected>
+                <value xsi:type="xsd:string">space end       </value>
+            </expected>
+        </resultNode>
+        <resultNode name="trim phrase">
+            <expected>
+                <value xsi:type="xsd:string">this is a phrase that does not require trimming</value>
+            </expected>
+        </resultNode>
+        <resultNode name="trim rule 61 spaces">
+            <expected>
+                <value xsi:type="xsd:string"/>
+            </expected>
+        </resultNode>
+    </testCase>
+</testCases>
