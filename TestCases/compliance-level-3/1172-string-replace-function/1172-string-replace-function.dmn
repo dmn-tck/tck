@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<semantic:definitions xmlns:semantic="https://www.omg.org/spec/DMN/" xmlns:triso="http://www.trisotech.com/2015/triso/modeling"  xmlns:dmndi="https://www.omg.org/spec/DMN/DMNDI/"  xmlns:di="https://www.omg.org/spec/SCE/DI/"  xmlns:dc="https://www.omg.org/spec/SCE/DC/"  xmlns:trisodmn="http://www.trisotech.com/2016/triso/dmn"  xmlns:feel="https://www.omg.org/spec/DMN/FEEL/"  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"  xmlns:xsd="http://www.w3.org/2001/XMLSchema"  xmlns="http://www.trisotech.com/definitions/_93366e3f-b7d8-41e4-bdff-a70d1f983ae4" id="_93366e3f-b7d8-41e4-bdff-a70d1f983ae4" name="Drawing 1" namespace="http://www.trisotech.com/definitions/_93366e3f-b7d8-41e4-bdff-a70d1f983ae4" exporter="Decision Modeler" exporterVersion="12.3.0" expressionLanguage="https://www.omg.org/spec/DMN/FEEL/" dmnVersion="1.8">
+    <semantic:decision name="string replace with no limits">
+        <semantic:variable name="string replace with no limits" typeRef="string"/>
+        <semantic:literalExpression typeRef="string">
+            <semantic:text>string replace("hello (name?)!", "(name?)", "DMN")</semantic:text>
+        </semantic:literalExpression>
+    </semantic:decision>
+    <semantic:decision name="string replace count from beginning">
+        <semantic:variable name="string replace count from begining" typeRef="string"/>
+        <semantic:literalExpression typeRef="string" >
+            <semantic:text>string replace("aaaaa", "a", "b", 2)</semantic:text>
+        </semantic:literalExpression>
+    </semantic:decision>
+    <semantic:decision id="_00bd8925-8fee-417f-8d14-ec45cebc4ed3" name="string replace count from end">
+        <semantic:variable name="string replace count from end" typeRef="string"/>
+        <semantic:literalExpression typeRef="string">
+            <semantic:text>string replace("aaaaa", "a", "b", -2)</semantic:text>
+        </semantic:literalExpression>
+    </semantic:decision>
+    <semantic:decision name="string replace count from end">
+        <semantic:variable name="string replace count from end" typeRef="string"/>
+        <semantic:literalExpression typeRef="string">
+            <semantic:text>string replace("aaaaa", "a", "b", -2)</semantic:text>
+        </semantic:literalExpression>
+    </semantic:decision>
+    <semantic:decision name="string replace null input">
+        <semantic:variable name="string replace null input" typeRef="string"/>
+        <semantic:literalExpression typeRef="string">
+            <semantic:text>string replace(null, "from", "to")</semantic:text>
+        </semantic:literalExpression>
+    </semantic:decision>
+    <semantic:decision name="string replace null match">
+        <semantic:variable name="string replace null match" typeRef="string"/>
+        <semantic:literalExpression typeRef="string">
+            <semantic:text>string replace("hello", null, "to")</semantic:text>
+        </semantic:literalExpression>
+    </semantic:decision>
+    <semantic:decision name="string replace null replace">
+        <semantic:variable name="string replace null replace" typeRef="string"/>
+        <semantic:literalExpression typeRef="string">
+            <semantic:text>string replace("hello", "from", null)</semantic:text>
+        </semantic:literalExpression>
+    </semantic:decision>
+
+
+</semantic:definitions>

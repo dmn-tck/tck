@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<testCases xmlns="http://www.omg.org/spec/DMN/20160719/testcase" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <modelName>1172-string-replace-function.dmn</modelName>
+    <testCase id="tc-1" name="tc-1">
+        <resultNode name="string replace count from beginning">
+            <expected>
+                <value xsi:type="xsd:string">bbaaa</value>
+            </expected>
+        </resultNode>
+        <resultNode name="string replace count from end">
+            <expected>
+                <value xsi:type="xsd:string">aaabb</value>
+            </expected>
+        </resultNode>
+        <resultNode name="string replace with no limits">
+            <expected>
+                <value xsi:type="xsd:string">hello DMN!</value>
+            </expected>
+        </resultNode>
+        <resultNode name="string replace null input">
+            <expected>
+                <value xsi:nil="true"/>
+            </expected>
+        </resultNode>
+        <resultNode name="string replace null match">
+            <expected>
+                <value xsi:type="xsd:string">hello</value>
+            </expected>
+        </resultNode>
+        <resultNode name="string replace null replace">
+            <expected>
+                <value xsi:type="xsd:string">hello</value>
+            </expected>
+        </resultNode>
+    </testCase>
+</testCases>
