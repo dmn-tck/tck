@@ -3,18 +3,17 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
   <modelVersion>4.0.0</modelVersion>
   <groupId>org.omg.dmn</groupId>
-  <artifactId>tck-runner-quantumdmn</artifactId>
+  <artifactId>tck-runner-quantumbpm</artifactId>
   <version>1.0.0-SNAPSHOT</version>
-  <name>DMN :: TCK :: jUnit Runner :: QuantumDMN</name>
+  <name>DMN :: TCK :: jUnit Runner :: QuantumBPM</name>
 
   <properties>
+    <quantumbpm.version>2.2.0</quantumbpm.version>
     <slf4j.version>2.0.16</slf4j.version>
     <logback.version>1.5.8</logback.version>
     <junit.version>4.13.2</junit.version>
 
-    <maven.compiler.release>17</maven.compiler.release>
-    <maven.compiler.source>17</maven.compiler.source>
-    <maven.compiler.target>17</maven.compiler.target>
+    <maven.compiler.release>21</maven.compiler.release>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
   </properties>
 
@@ -31,11 +30,11 @@
       <version>${project.version}</version>
     </dependency>
 
-    <!-- QuantumDMN Java SDK -->
+    <!-- QuantumBPM Java SDK -->
     <dependency>
-      <groupId>com.quantumdmn</groupId>
-      <artifactId>dmn-java-client</artifactId>
-      <version>1.0.0-SNAPSHOT</version>
+      <groupId>com.quantumbpm</groupId>
+      <artifactId>quantum-client</artifactId>
+      <version>${quantumbpm.version}</version>
     </dependency>
 
     <!-- log dependencies -->
@@ -61,6 +60,11 @@
 
   <build>
     <plugins>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-compiler-plugin</artifactId>
+        <version>3.13.0</version>
+      </plugin>
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-surefire-plugin</artifactId>
