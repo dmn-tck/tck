@@ -134,7 +134,7 @@
                             borderWidth: 1,
                             data: [
                             <#list cbl.dataset as dp>
-                                ${dp.data[0]}<#if dp_has_next>,</#if>
+                                ${dp.data[0]?c}<#if dp_has_next>,</#if>
                             </#list>
                             ]
                         },
@@ -145,7 +145,7 @@
                             borderWidth: 1,
                             data: [
                                 <#list cbl.dataset as dp>
-                                ${dp.data[1]}<#if dp_has_next>,</#if>
+                                ${dp.data[1]?c}<#if dp_has_next>,</#if>
                                 </#list>
                             ]
                         },
@@ -156,7 +156,7 @@
                             borderWidth: 1,
                             data: [
                                 <#list cbl.dataset as dp>
-                                ${dp.data[2]}<#if dp_has_next>,</#if>
+                                ${dp.data[2]?c}<#if dp_has_next>,</#if>
                                 </#list>
                             ]
                         },
@@ -167,7 +167,7 @@
                             borderWidth: 1,
                             data: [
                                 <#list cbl.dataset as dp>
-                                ${dp.data[3]}<#if dp_has_next>,</#if>
+                                ${dp.data[3]?c}<#if dp_has_next>,</#if>
                                 </#list>
                             ]
                         }
@@ -185,7 +185,7 @@
                             borderWidth: 1,
                             data: [
                             <#list cblp.dataset as dp>
-                            ${dp.data[0]}<#if dp_has_next>,</#if>
+                            ${dp.data[0]?c}<#if dp_has_next>,</#if>
                             </#list>
                             ]
                         },
@@ -196,7 +196,7 @@
                             borderWidth: 1,
                             data: [
                             <#list cblp.dataset as dp>
-                            ${dp.data[1]}<#if dp_has_next>,</#if>
+                            ${dp.data[1]?c}<#if dp_has_next>,</#if>
                             </#list>
                             ]
                         },
@@ -207,7 +207,7 @@
                             borderWidth: 1,
                             data: [
                             <#list cblp.dataset as dp>
-                            ${dp.data[2]}<#if dp_has_next>,</#if>
+                            ${dp.data[2]?c}<#if dp_has_next>,</#if>
                             </#list>
                             ]
                         },
@@ -218,7 +218,7 @@
                             borderWidth: 1,
                             data: [
                             <#list cblp.dataset as dp>
-                            ${dp.data[3]}<#if dp_has_next>,</#if>
+                            ${dp.data[3]?c}<#if dp_has_next>,</#if>
                             </#list>
                             ]
                         }
