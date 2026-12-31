@@ -107,7 +107,11 @@ public class Vendor {
     }
 
     public String getFileNameId() {
-        return product.replaceAll( "//s+,","" ) + "_" + version.replaceAll( "//s+", "" );
+        // This ID is both a filename and a URL segment. Escape '~' first to keep
+        // literal escape sequences distinct from encoded path separators.
+        return (product + "_" + version).replace( "~", "~7E" )
+                                        .replace( "/", "~2F" )
+                                        .replace( "\\", "~5C" );
     }
 
     public long getSucceeded() {
