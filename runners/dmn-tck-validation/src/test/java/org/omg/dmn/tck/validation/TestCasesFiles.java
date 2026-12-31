@@ -39,6 +39,7 @@ import org.w3c.dom.Node;
 import org.w3c.dom.NodeList;
 import org.xml.sax.SAXException;
 
+import static org.hamcrest.CoreMatchers.hasItem;
 import static org.hamcrest.CoreMatchers.is;
 import static org.hamcrest.MatcherAssert.assertThat;
 
@@ -296,13 +297,22 @@ public class TestCasesFiles {
 
     @Test
     public void testCaseFileIsValid() throws Exception {
+        List<String> models = Arrays.stream(basedir.listFiles())
+                                    .filter(file -> file.isFile() && file.getName().endsWith(".dmn"))
+                                    .map(File::getName)
+                                    .collect(Collectors.toList());
         for (File dmnFile : basedir.listFiles((dir, name) -> name.matches(".*\\.xml$"))) {
             Validator validator = testCasesSchema.newValidator();
             validator.setProperty(XMLConstants.ACCESS_EXTERNAL_DTD, "");
             validator.setProperty(XMLConstants.ACCESS_EXTERNAL_SCHEMA, "");
             validator.validate(new StreamSource(dmnFile));
 
-            TestCases testCases = TckMarshallingHelper.load(new FileInputStream(dmnFile));
+            TestCases testCases;
+            try (FileInputStream input = new FileInputStream(dmnFile)) {
+                testCases = TckMarshallingHelper.load(input);
+            }
+            assertThat(dmnFile + ": modelName must identify a DMN file in the suite",
+                       models, hasItem(testCases.getModelName()));
             Map<String, Long> idCounting = testCases.getTestCase()
                                                     .stream()
                                                     .map(TestCases.TestCase::getId)
