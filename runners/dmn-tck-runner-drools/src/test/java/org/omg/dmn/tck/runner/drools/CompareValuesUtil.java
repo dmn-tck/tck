@@ -47,7 +47,7 @@ public final class CompareValuesUtil {
     }
 
     private static boolean areEqualMaps(Map<Object, Object> map1, Map<Object, Object> map2) {
-        if (map1.size() != map2.size()) {
+        if (!map1.keySet().equals(map2.keySet())) {
             return false;
         }
         for (Map.Entry<Object, Object> entry : map1.entrySet()) {
