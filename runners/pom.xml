@@ -104,6 +104,17 @@
         <module>dmn-tck-runner-quantumbpm</module>
       </modules>
     </profile>
+    <profile>
+      <id>praecepta</id>
+      <activation>
+        <file>
+          <exists>enable-praecepta.flag</exists>
+        </file>
+      </activation>
+      <modules>
+        <module>dmn-tck-runner-praecepta</module>
+      </modules>
+    </profile>
   </profiles>
 
   <build>
